@@ -1,6 +1,6 @@
 """Exakter Rechenweg für die M/M/k-Schlange mit Anlaufzeit (Matrix-geometrische Methode) und die Dauerlösungen nach Erlang C.
 
-Herkunft: eigene Neuschreibung nach dem Quasi-Geburts-Sterbe-Prozess (Neuts), ohne Abschneiden der Schlange: Ab der Ebene m + 1 sind die
+Herkunft: eigene Neuschreibung nach dem Quasi-Geburts-Sterbe-Prozess, ohne Abschneiden der Schlange: Ab der Ebene m + 1 sind die
 Blöcke gleich, die Schlange dort ist matrix-geometrisch (pi_{L+j} = pi_L R^j); darunter wird ebenenweise eliminiert.
 
 Ebene = Zahl der Anfragen n, Phase = Zahl der betriebsbereiten Server s in [t, m]. Zeiten in Bearbeitungszeiten (Mittel 1, exponentiell),

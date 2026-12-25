@@ -305,7 +305,7 @@ with st.expander("🔧 Wie wir das erreichen – vollständiger Methodenvergleic
 | Untergrenze der Leistung | Jede Regel braucht mindestens die arbeitenden Server, also die Last selbst; daraus folgt die Obergrenze der Ersparnis gegen passend bemessen. | Schranke |
 
 „Beste Regel“ heißt: die sparsamste Einstellung aus Dauerlösung, Sockel mit Deckel und Wartefrist (mit und ohne Sockel), die die Vorgabe hält. Das ist nicht das Optimum über alle Regeln.
-Der Kern ist aus der Literatur bekannt (Gandhi, Harchol-Balter und Mitautoren, 2010); hier ist die anschauliche Gegenüberstellung der Gegner der Beitrag, nicht ein neues Ergebnis.
+Der Vergleich mit einer passend gewählten festen Serverzahl ist nicht neu (Gandhi, Gupta, Harchol-Balter und Kozuch 2010, dort NEVEROFF, gemessen am Produkt aus Leistung und Antwortzeit); hier ist die anschauliche Gegenüberstellung der Gegner der Beitrag, nicht ein neues Ergebnis.
 """
         )
     with tab_hand:

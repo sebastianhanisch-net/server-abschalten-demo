@@ -251,6 +251,18 @@ def test_unbekannte_last_wartefrist_zufaellige_anlaufzeit():
     assert sum(z["frist"]["W_zwischen_max"] > 0.1 for z in zeilen) == 1
 
 
+def test_unbekannte_last_wartefrist_spart_zufaellig_nur_bei_anlaufzeit_1_mehr_als_die_messregel():
+    for s in ("20", "40"):
+        for D in (1.0, 10.0, 100.0):
+            z = DA.last_zeile("zufällig", s, D)
+            assert (z["frist"]["P"] < z["mess"]["P"]) == (D == 1.0), (s, D)
+            z = DA.last_zeile("fest", s, D)
+            if z["frist"]:
+                assert z["frist"]["P"] > z["mess"]["P"], (s, D)
+    a = [_ersp(DA.last_zeile("zufällig", s, 1.0)[k]["P"], DA.last_zeile("zufällig", s, 1.0)["P_passend"]) for k in ("frist", "mess") for s in ("20", "40")]
+    assert [round(x, 1) for x in a] == [11.0, 18.7, 10.2, 18.0]
+
+
 def test_unbekannte_last_passend_und_gemischt_zur_groessten_last_sind_exakt():
     """Leistung = Mittel über die fünf Lasten = 15 + 0,6 (Serverzahl − 15), weil arbeitende Server im Mittel die Last sind (mittlere Last aller Lagen 15)."""
     for sp, n, lam in (("20", 22, 18.0), ("40", 25, 21.0)):
