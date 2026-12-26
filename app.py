@@ -89,6 +89,17 @@ Die Demo fragt, **wie viel Abschalten spart und womit man vergleicht**: Gegen �
 *Anwendungsbeispiel, keine Beratung: Dienst und Zahlen sind erfunden.* Weiter unten stehen die **Kernfragen** mit den Experimenten und der Expander **🔧 Wie wir das erreichen – vollständiger Methodenvergleich**.
 """
 )
+
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/server-abschalten-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Ein Online-Dienst betreibt mehrere Server. Leere Server verbrauchen Strom, aber ein ausgeschalteter Server braucht Zeit zum Hochfahren, und währenddessen warten Anfragen. Wie viel das Abschalten spart, hängt davon ab, **womit man vergleicht**. Gegen „alle Server dauerhaft an“ kann eine gute Schaltregel stark aussehen. Gegen genau so viele dauerhaft laufende Server, wie die Wartevorgabe verlangt, bleibt oft viel weniger übrig, vor allem bei langem Anlauf. Und selten zwischen zwei Serverzahlen zu wechseln, ohne auf die Warteschlange zu schauen, kann sparsamer sein als die geprüften Schaltregeln. Die Demo stellt diese Vergleiche nebeneinander. Dienst und Zahlen sind erfunden.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/server-abschalten-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
 st.caption("🔗 Die Adresszeile oben spiegelt Ihre aktuelle Konfiguration wider – einfach kopieren, um ein Szenario zu teilen.")
 
 load_permalink_settings()
