@@ -47,3 +47,11 @@ def test_every_slider_at_its_min_and_max_does_not_raise():
                 value = int(value)
             slider.set_value(value).run(timeout=TIMEOUT)
             assert not at.exception, (label, edge, [str(e) for e in at.exception])
+
+
+def test_lesehilfe_steht_nur_einmal():
+    """Die Lesehilfe (Einleitungssatz und Symboltabelle) kommt aus dem erzeugten Block; im Formelteil steht sie nicht noch einmal."""
+    at = _fresh_app()
+    formeln = next(e for e in at.expander if e.label == "📐 Mathematische Formulierung")
+    assert sum(m.value.count("**Lesehilfe.**") for m in at.markdown) == 1
+    assert sum(m.value.count("| Symbol | Bedeutung |") for m in formeln.markdown) == 1

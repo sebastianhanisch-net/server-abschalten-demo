@@ -331,6 +331,26 @@ Der Vergleich mit einer passend gewählten festen Serverzahl ist nicht neu (Gand
     with tab_ann:
         st.markdown(C.ANNAHMEN_MARKDOWN)
 
+with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/server-abschalten-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind $k$ Server, die Ankunftsrate $\lambda$, die mittlere Anlaufzeit $D$, die Leerlaufleistung $p$ und die Wartevorgabe $W^*$. Gesucht ist, wie viel Leistung eine Schaltregel gegenüber verschiedenen Vergleichslösungen spart.
+
+| Symbol | Bedeutung |
+|---|---|
+| $k$ | Zahl der Server |
+| $\lambda$ | Anfragen je mittlerer Bearbeitungszeit |
+| $D$ | mittlere Anlaufzeit in Bearbeitungszeiten |
+| $p$ | Leistung eines leeren Servers (arbeitender Server: 1) |
+| $W^*$ | höchste erlaubte mittlere Wartezeit |
+| $n$ | passend bemessene Zahl dauerhaft laufender Server |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/server-abschalten-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
+
 st.markdown("---")
 st.caption(
     "Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – "

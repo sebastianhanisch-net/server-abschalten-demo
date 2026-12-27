@@ -163,7 +163,7 @@ Bei langem Anlauf ist der Fahrplan mit Vorlauf weit besser als jede geprüfte Zu
 
 ## Verifikation
 
-233 Tests (`pytest tests/`, seriell). Die Orakel-Tests rechnen die Größen aus den Annahmen auf einem anderen Weg neu:
+234 Tests (`pytest tests/`, seriell). Die Orakel-Tests rechnen die Größen aus den Annahmen auf einem anderen Weg neu:
 
 - **Orakel:** `tests/test_oracle_kette.py` (die exakte Rechnung gegen eine dichte Gleichgewichtsrechnung auf der abgeschnittenen Zustandsmenge mit `numpy.linalg.lstsq`, Dauerlösungen gegen die Formel mit Fakultäten, Ereignissimulation gegen die Kette im Band), `tests/test_oracle_suche.py` (die Suche mit Abbruch gegen die vollständige Aufzählung; Wartezeit fällt mit dem Sockel und steigt mit der Fristrate), `tests/test_oracle_schranke.py` (lineares Programm als untere Schranke für alle Regeln, die Zahl der Anfragen und der eingeschalteten Server kennen, k = 4 und 5: keine Regel der App liegt darunter).
 - **Handrechnung:** `tests/test_handbeispiel.py` (die drei Handbeispiele mit exakten Brüchen gegen die Rechnung der App und im Band gegen die Simulation) und `tests/test_einheiten.py` (Übergangsblöcke, Erlang C, Gegner, Regelsuche und Ereignisse der Simulation an Mini-Instanzen, deren Bearbeitungszeiten vorgegeben sind und von Hand gerechnet wurden).
